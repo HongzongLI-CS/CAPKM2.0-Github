@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite the research article below."
+type: software
+title: "CAPKM++ 2.0 for k-means clustering (MATLAB)"
+authors:
+  - family-names: Li
+    given-names: Hongzong
+    orcid: https://orcid.org/0000-0002-5774-7557
+repository-code: https://github.com/HongzongLI-CS/CAPKM2.0-Github
+preferred-citation:
+  type: article
+  title: "CAPKM++2.0: An upgraded version of the collaborative annealing power k-means++ clustering algorithm"
+  authors:
+    - family-names: Li
+      given-names: Hongzong
+      orcid: https://orcid.org/0000-0002-5774-7557
+    - family-names: Wang
+      given-names: Jun
+      orcid: https://orcid.org/0000-0002-1305-5735
+  journal: Knowledge-Based Systems
+  year: 2023
+  volume: 262
+  # The journal uses an article number in place of a page range.
+  start: 110241
+  doi: 10.1016/j.knosys.2022.110241
